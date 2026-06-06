@@ -13,6 +13,7 @@ export default function App() {
         <Route path="/search" element={<SearchResults />} />
         <Route path="/product/:id" element={<ProductDetail />} />
       </Routes>
+      ''' footer className="bg-gray-800 text-white text-center py-4"'''
     </BrowserRouter>
   );
 }
